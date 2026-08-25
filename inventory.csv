@@ -1,0 +1,10 @@
+Bearing,1001,6014 Bearing,25,0.05,20.0,500.0,
+Bolt,1002,M8 Hex Bolt,100,0.20,40.0,8.0,HEX,
+Drill_Bit,1003,9mm HSS Drill Bit,30,4.50,8.0,HSS,
+Gear,1004,Steel Gear,15,0.15,24,Steel,50.0,
+Nut,1005,M9 Hex Nut,120,0.10,8.0,1.25,
+Screwdriver,1006,Phillips Screwdriver,18,7.50,6.0,PHILLIPS,
+ScrewDrriveBit,1007,Phillips Driver Bit,50,2.25,4.0,PHILLIPS,
+Threaded_Rod,1008,M10 Threaded Rod,12,9.00,10.0,1000.0,1.5,
+Washer,1009,M7 Washer,200,0.05,16.0,8.0,1.5,
+Wire,1010,Red Copper Wire,40,12.00,18.0,25.0,Red
